@@ -1,0 +1,15 @@
+.env
+python-weather/
+.vscode/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+packages.txt
+plugins/
+.dockerignore
+simple_auth_manager_passwords.json.generated
+.git
+airflow.db-shm
+airflow.db-wal
+airflow_settings.yaml	
